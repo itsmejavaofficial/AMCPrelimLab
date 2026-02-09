@@ -7,7 +7,7 @@ import '../utils/persona_prompt_helper.dart';
 
 // Service for communicating with Google Gemini AI API
 class GeminiService {
-  static const String apiKey = 'AIzaSyDju_PtGalj5B9R5xecCGHpFaIz_iW5Y58';  // API key (should be secured)
+  static const String apiKey = '';  // API key (should be secured)
   static const String apiUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent';
   static const Duration timeoutDuration = Duration(seconds: 15);  // Request timeout
 
